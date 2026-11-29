@@ -1,0 +1,86 @@
+.login-page {
+  display: grid;
+  place-items: center;
+  padding: 48px 16px;
+}
+
+.login-card {
+  width: min(100%, 440px);
+  padding: 32px;
+  background: #4b8fdc;
+  border: 1px solid #dbe1ee;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(16, 22, 47, 0.1);
+}
+
+.login-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-form button {
+  padding: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.login-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.role-picker {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.role-picker legend {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.role-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 8px;
+}
+
+.role-option {
+  position: relative;
+  margin: 0;
+  padding: 12px 8px;
+  border: 1px solid #dbe1ee;
+  border-radius: 8px;
+  color: #334155;
+  text-align: center;
+  cursor: pointer;
+}
+
+.role-option input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.role-option.selected {
+  border-color: #2563eb;
+  background: #eaf1ff;
+  color: #1d4ed8;
+}
+
+.role-option:focus-within,
+.role-option:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}

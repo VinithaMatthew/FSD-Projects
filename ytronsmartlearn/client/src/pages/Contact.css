@@ -1,0 +1,44 @@
+.contact-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  padding: 48px 0;
+}
+
+.contact-intro p {
+  color: #5d6785;
+  line-height: 1.7;
+}
+
+.contact-card {
+  padding: 32px;
+  background: #066ed0;
+  border: 1px solid #dbe1ee;
+  border-radius: 12px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact-submit {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.contact-submit:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+@media (max-width: 700px) {
+  .contact-page {
+    grid-template-columns: 1fr;
+  }
+}

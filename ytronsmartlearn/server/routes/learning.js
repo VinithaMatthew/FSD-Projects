@@ -1,0 +1,12 @@
+const r = require('express').Router();
+const c = require('../controllers/learning');
+const { protect, authorize } = require('../middleware/auth');
+const stu = [protect, authorize('student')];
+r.get('/student/dashboard', ...stu, c.dashboard);
+r.post('/enrollments', ...stu, c.enroll);
+r.get('/enrollments/my', ...stu, c.my);
+r.get('/progress/:courseId', ...stu, c.getProgress);
+r.put('/progress/:courseId', ...stu, c.updateProgress);
+r.get('/certificates/my', ...stu, c.myCertificates);
+r.get('/certificates/course/:courseId', ...stu, c.certificate);
+module.exports = r;

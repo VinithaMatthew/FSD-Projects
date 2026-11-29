@@ -1,0 +1,268 @@
+
+.Hero h3{
+  font-size:30px;
+  text-align: center;
+  color: #0e0101;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  font-family: 'poppins', sans-serif;
+  max-width:900px;
+  padding: 0 24px;
+  margin: 64px;
+
+}
+.Hero .scribble{
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  color: #2563eb;
+}
+.Hero .scribble::after{
+  content: "";
+  position: absolute;
+  left: -2%;
+  bottom: -7px;
+  width: 104%;
+  height: 7px;
+  border-bottom: 3px solid #f59e0b;
+  border-radius: 50%;
+  transform: rotate(-1.5deg);
+  padding-bottom: 50px;
+}
+.Hero p{
+  font-size: 14px;
+  text-align: center;
+  color: #0e0101;
+  margin-bottom: 3rem;
+  font-weight: 200;
+  font-family: 'poppins', sans-serif;
+  max-width:900px;
+  padding-top:50px;
+  margin-bottom: 0.1rem;
+}
+.search-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 24px auto; 
+    flex-direction: column;
+}
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: min(500px, 100%);
+  height: 40px;
+}
+
+.search-field input {
+  flex: 1;
+  min-width: 0;
+  max-height: 80px;
+  padding: 0 12px;
+  border: 1px solid #ccc;
+}
+
+.search-field input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 10px;
+  height: 30px;
+  box-sizing: border-box;
+}
+
+.btn-search {
+  padding: 0 16px;
+}
+.btn-search
+{
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 2px 5px;
+    border-radius: 4px;
+    height: 30px;
+    box-sizing: border-box;
+}
+.Trusted-Companies{
+  text-align: center;
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+.Trusted-Companies h4{
+   color:#5b5757;
+   font-size: 10px;
+}
+.company-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.company-logos img {
+  width: 140px;
+  height: 60px;
+  object-fit: contain;
+}
+.Courses-Card {
+  margin-top: 40px;
+}
+.Course-Heading h3 {
+  text-align: center;
+  margin: 0 0 8px;
+  padding: 0;
+}
+.Course-Heading p{
+   text-align: center;
+}
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  max-width: 110px;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+.course-card {
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+.course-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  object-position: center;
+  
+}
+
+.course-content {
+  padding: 16px;
+}
+
+.course-details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.course-rating {
+  color: #b45309;
+}
+
+.course-price {
+  color: #1d4ed8;
+}
+.show-all-courses {
+  display: block;
+  margin: 24px auto;
+}
+.Testimonies > h3 {
+  text-align: center;
+  font-family: 'Lucida Sans', sans-serif;
+  font-size: 20px;
+}
+
+.Testimonies > p {
+  text-align: center;
+}
+.testimonial-section {
+  overflow: hidden;
+  max-width :fit-content;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.testimonial-track {
+  display: flex;
+  width: max-content;
+  animation: testimonial-marquee 28s linear infinite;
+}
+
+.testimonial-section:hover .testimonial-track {
+  animation-play-state: paused;
+}
+
+.testimonial-group {
+  display: flex;
+  gap: 20px;
+  padding-right: 20px;
+}
+
+.testimonial-card {
+  flex: 0 0 520px;
+  margin: 0;
+  padding: 20px;
+  overflow: hidden;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 5px 16px rgba(15, 23, 42, 0.1);
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  border-color: #93b4d8;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+}
+
+.testimonial-student {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.testimonial-student img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover .testimonial-student img {
+  transform: scale(1.08) rotate(2deg);
+}
+
+.testimonial-student h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.2;
+}
+.testimonial-card blockquote{
+  font-family: Georgia, serif;
+  font-size: 10px;
+  font-style: italic;
+  line-height: 1.6;
+  color: #475569;
+}
+
+@keyframes testimonial-marquee {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-track {
+    animation: none;
+  }
+
+  .testimonial-card,
+  .testimonial-card:hover,
+  .testimonial-student img,
+  .testimonial-card:hover .testimonial-student img {
+    transition: none;
+  }
+}
